@@ -285,7 +285,7 @@ export const languages: { name: L; level: L }[] = [
 // Textos de la interfaz.
 export const ui = {
   es: {
-    title: "Deiver Pernia — Desarrollador Full Stack",
+    title: "Deiver Pernia · Desarrollador Full Stack",
     description: "Portafolio de Deiver Pernia, Desarrollador Full Stack: experiencia, proyectos, stack y contacto.",
     nav: {
       main: "Principal",
@@ -334,7 +334,7 @@ export const ui = {
     },
   },
   en: {
-    title: "Deiver Pernia — Full Stack Developer",
+    title: "Deiver Pernia · Full Stack Developer",
     description: "Portfolio of Deiver Pernia, Full Stack Developer: experience, projects, stack and contact.",
     nav: {
       main: "Main",
