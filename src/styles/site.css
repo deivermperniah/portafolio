@@ -661,6 +661,7 @@ main,
   height: 100%;
   object-fit: cover;
   object-position: bottom;
+  color: transparent;
 }
 
 .avatar-fallback {
