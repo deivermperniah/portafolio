@@ -332,6 +332,7 @@ export const ui = {
       errorText: "Inténtalo de nuevo o escríbeme al correo.",
       subject: "Nuevo mensaje desde el portafolio",
     },
+    footer: { top: "Volver arriba" },
   },
   en: {
     title: "Deiver Pernia · Full Stack Developer",
@@ -381,6 +382,7 @@ export const ui = {
       errorText: "Try again or email me directly.",
       subject: "New message from the portfolio",
     },
+    footer: { top: "Back to top" },
   },
 };
 
