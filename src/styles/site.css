@@ -1084,7 +1084,8 @@ textarea.input {
   padding-block: 28px;
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
+  text-align: center;
   gap: 12px;
   font-size: 14px;
   color: var(--muted);
