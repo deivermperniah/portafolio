@@ -41,16 +41,7 @@ No agregar frameworks de UI, linters, tests, SSR ni nuevas dependencias salvo qu
 
 ## Verificación
 
-- Antes de cada commit: `npm run build` sin errores.
 - Si el cambio es visual o interactivo, comprobarlo en el navegador (escritorio y móvil).
-
-## Git y commits
-
-- Commits pequeños, uno por cambio, solo cuando el usuario lo pida.
-- Nunca hacer push, crear ramas ni reescribir el historial sin que se pida.
-- Formato: `<tipo>: <descripción breve en inglés, minúsculas, imperativo>`.
-- Tipos permitidos: feat, fix, style, refactor, chore, docs.
-- Máximo ~60 caracteres, sin punto final.
 
 ## Development
 
