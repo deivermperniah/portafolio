@@ -203,7 +203,7 @@ export const projects: Project[] = [
     slug: "inge",
     name: "inge",
     description: {
-      es: "Gestor de tareas académicas organizadas por asignatura y trimestre, con progreso y panel de administración.",
+      es: "Gestor de tareas académicas por asignatura y trimestre, con progreso y panel de administración.",
       en: "Academic task manager organized by subject and term, with progress tracking and an admin panel.",
     },
     stack: ["Astro", "React", "TypeScript", "Tailwind CSS", "Supabase"],
