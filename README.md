@@ -8,7 +8,7 @@ Portafolio personal de una sola página, con estética neón/ciberpunk, modo cla
 
 - **Recorrer las secciones**: sobre mí, experiencia, proyectos, stack, educación, CV y contacto.
 - **Cambiar de tema** (claro/oscuro) y de **idioma** (`/` en español, `/en/` en inglés).
-- **Contactar** copiando el correo o con el formulario (enviado con FormSubmit).
+- **Contactar** copiando el correo o con el formulario (enviado con FormSubmit), y visitar GitHub, LinkedIn e Instagram desde el pie de página.
 - **Editar todo el contenido** desde un solo archivo (`src/data/profile.ts`).
 
 ## Stack
@@ -25,7 +25,7 @@ src/
 │   ├── index.astro         # Español
 │   └── en/index.astro      # Inglés
 ├── layouts/BaseLayout.astro
-├── components/             # Una sección por componente + Nav, Footer, Background
+├── components/             # Portfolio.astro (página completa), una sección por componente + Nav, Footer, Background
 ├── data/
 │   ├── profile.ts          # Todo el contenido editable (es/en)
 │   └── assets.ts           # Detección de archivos opcionales en public/
