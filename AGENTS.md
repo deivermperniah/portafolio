@@ -42,6 +42,8 @@ No agregar frameworks de UI, linters, tests, SSR ni nuevas dependencias salvo qu
 ## Verificación
 
 - Si el cambio es visual o interactivo, comprobarlo en el navegador (escritorio y móvil).
+- Después de cada cambio, revisar el `README.md` y actualizarlo si ya no coincide con el código (funciones, estructura, comandos o variables de entorno).
+- Si se ejecuta el build para probar, borrar después la carpeta generada (`dist/`).
 
 ## Development
 
