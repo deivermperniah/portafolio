@@ -206,7 +206,7 @@ export const projects: Project[] = [
       es: "Gestor de tareas académicas organizadas por asignatura y trimestre, con progreso y panel de administración.",
       en: "Academic task manager organized by subject and term, with progress tracking and an admin panel.",
     },
-    stack: ["Astro", "React", "Tailwind CSS", "Supabase"],
+    stack: ["Astro", "React", "TypeScript", "Tailwind CSS", "Supabase"],
     demo: "https://inge-iunav.vercel.app/",
     repo: "https://github.com/deivermperniah/inge",
     image: "/projects/inge.webp",
