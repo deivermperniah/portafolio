@@ -1,20 +1,24 @@
 ---
 import Icon from "./Icon.astro";
-import { profile, ui, type Lang } from "../data/profile";
+import { profile, contact } from "../data/profile";
 
-interface Props {
-  lang: Lang;
-}
-
-const { lang } = Astro.props;
+const socials = [
+  { label: "GitHub", icon: "github", href: contact.github },
+  { label: "LinkedIn", icon: "linkedin", href: contact.linkedin },
+  { label: "Instagram", icon: "instagram", href: contact.instagram },
+].filter((s) => s.href);
 ---
 
 <footer class="footer">
   <div class="container footer-inner">
     <p>© {new Date().getFullYear()} {profile.name}</p>
-    <a class="footer-top" href="#">
-      {ui[lang].footer.top}
-      <Icon name="arrow-up" size={16} />
-    </a>
+    <div class="socials">
+      {socials.map((s) => (
+        <a class="btn btn-outline" href={s.href} target="_blank" rel="noopener">
+          <Icon name={s.icon} size={16} />
+          {s.label}
+        </a>
+      ))}
+    </div>
   </div>
 </footer>

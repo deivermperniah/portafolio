@@ -1092,18 +1092,6 @@ textarea.input {
   color: var(--muted);
 }
 
-.footer-top {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.footer-top:hover {
-  color: var(--accent);
-}
-
 /* Responsive */
 @media (max-width: 960px) {
   .nav-links {
