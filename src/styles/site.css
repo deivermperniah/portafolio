@@ -560,10 +560,12 @@ main,
 
 /* Hero */
 .hero {
+  min-height: calc(100svh - 78px);
   padding-top: 96px;
   padding-bottom: 80px;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 28px;
 }
 
