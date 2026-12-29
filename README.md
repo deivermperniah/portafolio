@@ -25,10 +25,10 @@ src/
 │   ├── index.astro         # Español
 │   └── en/index.astro      # Inglés
 ├── layouts/BaseLayout.astro
-├── components/             # Portfolio.astro (página completa), una sección por componente + Nav, Footer, Background
+├── components/             # Portfolio.astro (página completa), secciones + Nav, Footer, Background
 ├── data/
 │   ├── profile.ts          # Todo el contenido editable (es/en)
-│   └── assets.ts           # Detección de archivos opcionales en public/
+│   └── assets.ts           # Archivos opcionales en public/ e iconos del stack
 ├── scripts/site.ts         # Tema, menú, copiar correo, formulario
 └── styles/site.css
 ```
