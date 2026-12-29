@@ -636,7 +636,6 @@ main,
 /* Sobre mí */
 .about {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   gap: 32px 48px;
 }
@@ -680,7 +679,8 @@ main,
 }
 
 .about-text {
-  flex: 1 1 320px;
+  flex: 1 1 0;
+  min-width: 0;
   max-width: 680px;
   display: flex;
   flex-direction: column;
@@ -1105,6 +1105,17 @@ textarea.input {
   }
 }
 
+@media (max-width: 640px) {
+  .about {
+    flex-direction: column;
+  }
+
+  .about-text {
+    flex: none;
+    width: 100%;
+  }
+}
+
 @media (max-width: 600px) {
   .container {
     padding-inline: 16px;
@@ -1135,6 +1146,31 @@ textarea.input {
   .cert {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .cert img {
+    width: 100%;
+  }
+
+  .contact-form .btn {
+    align-self: stretch;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .socials {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .socials .btn {
+    padding: 0 12px;
+    font-size: 13px;
+    gap: 6px;
   }
 
   .toast {
